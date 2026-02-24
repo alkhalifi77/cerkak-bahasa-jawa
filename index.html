@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="jv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pojok Baca Digital 8C</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a5f7a;
+            --cream: #fffdd0;
+            --text-dark: #333;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: var(--text-dark);
+        }
+
+        /* --- Header Section --- */
+        header {
+            background: linear-gradient(135deg, #1a5f7a 0%, #002b36 100%);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .header-content h1, .header-content h2 {
+            font-family: 'Oswald', sans-serif;
+            margin: 5px 0;
+            letter-spacing: 2px;
+        }
+
+        .logo-container {
+            perspective: 1000px;
+            margin-bottom: 15px;
+        }
+
+        .logo-sekolah {
+            width: 120px;
+            filter: drop-shadow(0 5px 15px rgba(0,0,0,0.5));
+            animation: rotateY 5s infinite linear;
+        }
+
+        @keyframes rotateY {
+            from { transform: rotateY(0deg); }
+            to { transform: rotateY(360deg); }
+        }
+
+        /* --- Marquee --- */
+        .marquee-container {
+            background: #ffd700;
+            color: #000;
+            padding: 5px 0;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        /* --- Identity Section --- */
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        .profile-card {
+            display: flex;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            gap: 30px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .profile-img {
+            width: 300px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 5px solid var(--primary);
+        }
+
+        .identity-data table {
+            border-collapse: collapse;
+            font-size: 1.1rem;
+        }
+
+        .identity-data td {
+            padding: 8px 5px;
+        }
+
+        /* --- Recount Section --- */
+        .recount-paper {
+            background-color: var(--cream);
+            padding: 40px;
+            margin-top: 30px;
+            border-radius: 5px;
+            box-shadow: 2px 2px 15px rgba(0,0,0,0.1);
+            position: relative;
+            border-left: 5px solid #d4c19c;
+        }
+
+        .recount-paper p {
+            text-align: justify;
+            text-indent: 40px;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        /* --- Gallery Slider --- */
+        .gallery-wrapper {
+            overflow: hidden;
+            background: #fff;
+            padding: 20px 0;
+            margin-top: 30px;
+            border-radius: 10px;
+        }
+
+        .gallery-track {
+            display: flex;
+            width: calc(250px * 8);
+            animation: scroll 20s linear infinite;
+        }
+
+        .gallery-track img {
+            width: 250px;
+            height: 180px;
+            object-fit: cover;
+            margin: 0 10px;
+            border-radius: 8px;
+        }
+
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(calc(-250px * 4)); }
+        }
+
+        /* --- Feedback Section --- */
+        .feedback-section {
+            background: white;
+            padding: 30px;
+            margin-top: 30px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        #feedback-form {
+            display: none;
+            margin-top: 20px;
+        }
+
+        textarea {
+            width: 100%;
+            height: 100px;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .saved-feedback {
+            margin-top: 20px;
+            text-align: left;
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 8px;
+            display: none;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="https://i.ibb.co.com/ycL3m19L/LOGO-SEKOLAH-Photoroom-1.png" alt="Logo" class="logo-sekolah">
+        </div>
+        <div class="header-content">
+            <h1>POJOK BACA DIGITAL 8C</h1>
+            <h2>BAHASA JAWA</h2>
+            <h3>SMP Negeri 15 Semarang</h3>
+            <p>Tahun Ajaran 2025/2026</p>
+        </div>
+    </header>
+
+    <div class="marquee-container">
+        <marquee scrollamount="5">SMP Negeri 15 Semarang, tiada hari tanpa prestasi.</marquee>
+    </div>
+
+    <div class="container">
+        <div class="profile-card">
+            <img src="https://i.ibb.co.com/kjxCTyn/18-IMG-8991.jpg" alt="Profile" class="profile-img">
+            <div class="identity-data">
+                <table>
+                    <tr><td><strong>Nama</strong></td><td>: Muchammad aqila alkhalifi</td></tr>
+                    <tr><td><strong>Kelas</strong></td><td>: 8C</td></tr>
+                    <tr><td><strong>No. Absen</strong></td><td>: 20</td></tr>
+                    <tr><td><strong>Guru Pengampu</strong></td><td>: Bu Endang</td></tr>
+                    <tr><td><strong>Mata Pelajaran</strong></td><td>: Bahasa Jawa</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="recount-paper">
+            <h3 style="text-align: center;">Pengalaman Ing Sekolah</h3>
+            <p>
+                Dinten punika kula ngrasa remen sanget amargi saged sinau basa Jawi wonten ing kelas 8C SMP Negeri 15 Semarang. Pasinaon dinten menika ngenani tata krama lan unggah-ungguh basa dhumateng tiyang sepuh. Bu Endang paring penjelasan kanthi cetha lan sabar, saengga kula lan kanca-kanca saged mangertos kados pundi caranipun ngginakaken basa krama alus ingkang leres.
+            </p>
+            <p>
+                Sasampunipun materi rampung, kula lan kanca-kanca dipunutus nggawe tulisan pengalaman utawi recount text. Kula milih nyitrakake kedadosan nalika lomba 17 Agustus ing sekolah. Senajan mboten juara setunggal, nanging rasa kekancan lan gotong royong ing kelas 8C dadi kenangan ingkang mboten saged dipunlalekaken. Mugi-mugi pasinaon menika saged dados sangu kagem masa depan.
+            </p>
+        </div>
+
+        <div class="gallery-wrapper">
+            <div class="gallery-track">
+                <img src="https://i.ibb.co.com/TqmS1Gc7/Whats-App-Image-2026-02-10-at-13-12-17.jpg">
+                <img src="https://i.ibb.co.com/GvrzsZFN/Whats-App-Image-2026-02-24-at-11-30-50.jpg">
+                <img src="https://i.ibb.co.com/kgMYMRZh/Whats-App-Image-2026-02-24-at-11-11-39.jpg">
+                <img src="https://i.ibb.co.com/0jKHPTcB/Whats-App-Image-2026-02-24-at-11-30-46-1.jpg">
+                <img src="https://i.ibb.co.com/TqmS1Gc7/Whats-App-Image-2026-02-10-at-13-12-17.jpg">
+                <img src="https://i.ibb.co.com/GvrzsZFN/Whats-App-Image-2026-02-24-at-11-30-50.jpg">
+                <img src="https://i.ibb.co.com/kgMYMRZh/Whats-App-Image-2026-02-24-at-11-11-39.jpg">
+                <img src="https://i.ibb.co.com/0jKHPTcB/Whats-App-Image-2026-02-24-at-11-30-46-1.jpg">
+            </div>
+        </div>
+
+        <div class="feedback-section">
+            <button onclick="showFeedback()">Beri Feedback Guru</button>
+            <div id="feedback-form">
+                <textarea id="feedbackText" placeholder="Serat penilaian lan feedback wonten mriki..."></textarea>
+                <br>
+                <button onclick="saveFeedback()">Save (Simpan ke Cloud)</button>
+            </div>
+            <div id="displayFeedback" class="saved-feedback">
+                <strong>Feedback Guru:</strong>
+                <p id="resultText"></p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; Kokurikuler 2026 – SMP Negeri 15 Semarang
+    </footer>
+
+    <script>
+        function showFeedback() {
+            document.getElementById('feedback-form').style.display = 'block';
+        }
+
+        function saveFeedback() {
+            const input = document.getElementById('feedbackText').value;
+            if(input.trim() !== "") {
+                // Simulasi pengiriman ke Firebase Firestore
+                console.log("Saving to Firebase: " + input);
+                
+                // Menampilkan hasil setelah "simpan"
+                document.getElementById('resultText').innerText = input;
+                document.getElementById('displayFeedback').style.display = 'block';
+                document.getElementById('feedback-form').style.display = 'none';
+                alert("Feedback sampun kasimpen!");
+            } else {
+                alert("Mangga dipunisi rumiyin.");
+            }
+        }
+    </script>
+</body>
+</html>
